@@ -1,16 +1,5 @@
 # Horus Exam - User Management System
 
-Full-stack web application untuk manajemen pengguna dengan REST API backend (Flask) dan frontend modern (Vue.js).
-
-## 📋 Daftar Isi
-- [Fitur Utama](#fitur-utama)
-- [Teknologi](#teknologi)
-- [Struktur Project](#struktur-project)
-- [Instalasi](#instalasi)
-- [Cara Menjalankan](#cara-menjalankan)
-- [API Documentation](#api-documentation)
-- [Screenshots](#screenshots)
-
 ## ✨ Fitur Utama
 
 ### Backend
